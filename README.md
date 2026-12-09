@@ -14,7 +14,7 @@ Hello, I'm Ghazal Nazari, a passionate data scientist and AI enthusiast with a m
 - 📈 **Visualization**: A keen eye for data visualization to convey meaningful insights.
 - 🤖 **Machine Learning**: Skilled in building robust machine learning models for forecasting and decision-making.
 
-## Why Choose Me? 🤔
+## Why Me? 🤔
 
 I bring a unique blend of skills and experiences, making me an ideal choice for challenging scenarios:
 
@@ -22,6 +22,4 @@ I bring a unique blend of skills and experiences, making me an ideal choice for 
 - 🧠 **Analytical Skills**: Capable of analyzing diverse situations and making optimal decisions.
 - 📉 **Operational Efficiency**: Commitment to contributing to operational efficiency and profitability through data-driven insights.
 
-## Let's Connect! 📬
 
-If you're looking for someone who can analyze situations, make informed decisions, and contribute to your team's success, I'm the right choice. Feel free to reach out to me at [ghazalnazari1990@gmail.com](mailto:ghazalnazari1990@gmail.com) for collaboration or inquiries. Let's explore the exciting possibilities of data science together! 😉
