@@ -1,13 +1,14 @@
 # Ghazal Nazari - Data Scientist 👩‍💻
 
-Hello, I'm Ghazal Nazari, a passionate data scientist and AI enthusiast with a master's degree in industrial engineering and international management. Currently, I am gaining valuable experience as a week student at Mercedes Benz service group in Berlin. My diverse background includes roles in business, finance, supply chain, industrial engineering, and project management.
+With over 7 years of experience in supply chain optimization and 2+ years in machine learning, deep learning, and data-driven analytics, I combine strong domain expertise with advanced technical skills. Proficient in Python, SQL, cloud-based data pipelines, and data visualization tools such as Power BI and Tableau. Experienced in developing predictive models for demand forecasting, fraud detection, and behavioral analysis. Additionally, I have worked with LLM-based solutions (GPT-3.5/4, Ollama) and developed AI-driven chatbot systems using Lang Chain for process automation. My research interests focus on applying data-driven and AI-based methods to solve real-world optimization and decision-making problems.
+
 
 ## Professional Background 🌐
 
 - 🎓 Master's student in Industrial Engineering with a focus on Data Science and AI.
-- 🎓 Master's student in Industrial Engineering
+- 🎓 Master's student in Industrial Engineering - Systems & Productivity
 - 💼 Supply Chain and IT Operation Manger at Pickmotion, Berlin
-- 💼 Work Student at Mercedes Benz Service Group, Berlin.
+- 💼 Junior Prozess- und Projektmanagement at Mercedes Benz Service Group, Berlin.
 
 ## Skills and Expertise 🚀
 
