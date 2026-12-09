@@ -5,6 +5,8 @@ Hello, I'm Ghazal Nazari, a passionate data scientist and AI enthusiast with a m
 ## Professional Background 🌐
 
 - 🎓 Master's student in Industrial Engineering with a focus on Data Science and AI.
+- 🎓 Master's student in Industrial Engineering
+- 💼 Supply Chain and IT Operation Manger at Pickmotion, Berlin
 - 💼 Work Student at Mercedes Benz Service Group, Berlin.
 
 ## Skills and Expertise 🚀
